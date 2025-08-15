@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SKY — Inicio</title>
+    <link rel="stylesheet" href="estilos.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html"><img src="img/logo.JPG" alt="SKY"></a>
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="promociones.html">Promociones</a>
+            <a href="busqueda-categorias.html">Categorías</a>
+            <a href="notificaciones.html" title="Notificaciones"><i class="fas fa-bell"></i></a>
+            <a href="carrito.html" title="Carrito"><i class="fas fa-shopping-cart"></i></a>
+            <a href="login.html" title="Cuenta"><i class="fas fa-user"></i></a>
+
+
+        </nav>
+    </header>
+
+    <section class="banner">
+        <div class="slide">
+            <img src="img/promo.jpg" alt="Promoción temporada">
+            <div class="banner-content">
+                <h1>¡Bienvenido a SKY!</h1>
+                <p>Descubre las mejores promociones de la temporada</p>
+                <a class="btn btn-banner" href="productos.html">Ver productos</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="productos destacados">
+        <h2>Productos destacados</h2>
+        <div class="grid">
+            <article class="card">
+                <img src="img/levis.JPG" alt="Producto 1">
+                <h3>Jeans</h3>
+                <p class="price">$99.900</p>
+                <a class="btn" href="detalle-producto.html?id=1">Ver detalle</a>
+            </article>
+            <article class="card">
+                <img src="img/mujer.JPG" alt="Producto 2">
+                <h3>Top deportivo</h3>
+                <p class="price">$29.900</p>
+                <a class="btn" href="detalle-producto.html?id=2">Ver detalle</a>
+            </article>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <ul class="links">
+            <li><a href="#">Política de Privacidad</a></li>
+            <li><a href="#">Términos y Condiciones</a></li>
+            <li><a href="soporte.html">Soporte</a></li>
+        </ul>
+        <div class="footer-social">
+            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+        </div>
+        <p>© 2025 SKY</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

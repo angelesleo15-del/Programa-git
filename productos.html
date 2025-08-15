@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKY — Productos</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <script src="https://kit.fontawesome.com/a2e0a1f0b2.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="img/logo.JPG" alt="SKY"></a>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a class="active" href="productos.html">Productos</a>
+      <a href="promociones.html">Promociones</a>
+      <a href="busqueda-categorias.html">Categorías</a>
+      <a href="carrito.html" title="Carrito"><i class="fas fa-shopping-cart"></i></a>
+      <a href="notificaciones.html" title="Notificaciones"><i class="fas fa-bell"></i></a>
+      <a href="login.html" title="Cuenta"><i class="fas fa-user"></i></a>
+
+
+    </nav>
+  </header>
+
+  <main class="productos">
+    <h1>Catálogo</h1>
+    <div class="filtros">
+      <input type="search" placeholder="Buscar productos..." class="input-busqueda">
+      <select class="select-orden">
+        <option value="">Ordenar</option>
+        <option value="precio-asc">Precio: menor a mayor</option>
+        <option value="precio-desc">Precio: mayor a menor</option>
+        <option value="nuevos">Nuevos</option>
+      </select>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <img src="img/levis.JPG" alt="Levis">
+        <h3>Levis</h3>
+        <p class="price">$99.900</p>
+        <div class="actions">
+          <a class="btn-sec" href="detalle-producto.html?id=1">Detalle</a>
+          <button class="btn add-cart" data-id="1"><i class="fas fa-cart-plus"></i> Agregar</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="img/mujer.JPG" alt="Top deportivo">
+        <h3>Top deportivo</h3>
+        <p class="price">$29.000</p>
+        <div class="actions">
+          <a class="btn-sec" href="detalle-producto.html?id=2">Detalle</a>
+          <button class="btn add-cart" data-id="2"><i class="fas fa-cart-plus"></i> Agregar</button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <ul class="links">
+      <li><a href="#">Política de Privacidad</a></li>
+      <li><a href="#">Términos y Condiciones</a></li>
+      <li><a href="soporte.html">Soporte</a></li>
+    </ul>
+    <div class="footer-social">
+      <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+    </div>
+    <p>© 2025 SKY</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
