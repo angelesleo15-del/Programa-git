@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKY — Detalle de producto</title>
+  <link rel="stylesheet" href="estilos.css">
+ <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="img/logo.JPG" alt="SKY"></a>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="carrito.html" title="Carrito"><i class="fas fa-shopping-cart"></i></a>
+      <a href="login.html" title="Cuenta"><i class="fas fa-user"></i></a>
+      <a href="notifications.html" title="Notificaciones"><i class="fas fa-bell"></i></a>
+    </nav>
+  </header>
+
+  <main class="detalle-producto">
+    <div class="media">
+    <img src="img/levis.JPG" alt="Producto 1" style="width: 200px;">
+    </div>
+    <div class="info">
+      <h1>Jeans</h1>
+      <p class="price">$99.900</p>
+      <p class="desc">Descripción detallada del producto, materiales, talla y cuidados.</p>
+
+      <div class="opts">
+        <label>Talla
+          <select>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+          </select>
+        </label>
+        <label>Cantidad
+          <input type="number" min="1" value="1">
+        </label>
+      </div>
+
+      <div class="cta">
+        <button class="btn add-cart" data-id="1">Agregar al carrito</button>
+        <a class="btn-sec" href="productos.html">Seguir comprando</a>
+      </div>
+
+      <div class="extra">
+        <p><i class="fas fa-shield-alt"></i> Garantía 30 días</p>
+        <p><i class="fas fa-truck"></i> Envíos a todo el país</p>
+        <p><i class="fas fa-undo"></i> Devoluciones fáciles</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <ul class="links">
+      <li><a href="#">Política de Privacidad</a></li>
+      <li><a href="#">Términos y Condiciones</a></li>
+      <li><a href="soporte.html">Soporte</a></li>
+    </ul>
+    <div class="footer-social">
+      <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+    </div>
+    <p>© 2025 SKY</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

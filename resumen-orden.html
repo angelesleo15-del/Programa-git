@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKY — Resumen de orden</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+</head>
+
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="img/logo.JPG" alt="SKY"></a>
+    <nav class="nav">
+      <a href="notificaciones.html" title="Notificaciones"><i class="fas fa-bell"></i></a>
+      <a href="login.html" title="Cuenta"><i class="fas fa-user"></i></a>
+      <a href="carrito.html">Carrito</a>
+      <a class="active" href="resumen-orden.html">Resumen</a>
+  </header>
+
+  <main class="resumen-orden">
+    <h1>Resumen de la orden</h1>
+
+    <section class="datos-envio">
+      <h2>Datos de envío</h2>
+      <form class="form-grid">
+        <input type="text" placeholder="Nombre y Apellidos" required>
+        <input type="text" placeholder="Documento" required>
+        <input type="text" placeholder="Dirección" required>
+        <input type="text" placeholder="Ciudad" required>
+        <input type="text" placeholder="Departamento" required>
+        <input type="text" placeholder="Teléfono" required>
+      </form>
+    </section>
+
+    <section class="resumen">
+      <h2>Tu compra</h2>
+      <ul id="orderList">
+        <li>Producto 1 x 1 — $99.900</li>
+        <li>Producto 2 x 1 — $29.900</li>
+      </ul>
+      <p><strong>Envío:</strong> $10.000</p>
+      <p><strong>Total:</strong> $139.800</p>
+      <div class="acciones">
+        <a class="btn-sec" href="carrito.html">Volver al carrito</a>
+        <a class="btn" href="pago.html">Proceder al pago</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <ul class="links">
+      <li><a href="#">Política de Privacidad</a></li>
+      <li><a href="#">Términos y Condiciones</a></li>
+      <li><a href="soporte.html">Soporte</a></li>
+    </ul>
+    <div class="footer-social">
+      <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+    </div>
+    <p>© 2025 SKY</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

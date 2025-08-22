@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKY — Soporte</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html"><img src="img/logo.JPG" alt="SKY"></a>
+  <nav class="nav">
+    <a href="perfil.html">Perfil</a>
+    <a class="active" href="soporte.html">Soporte</a>
+    <a href = notificaciones.html title="Notificaciones"><i class="fas fa-bell"></i></a>
+    <a href="carrito.html" title="Carrito"><i class="fas fa-shopping-cart"></i></a>
+    <a href="login.html" title="Cuenta"><i class="fas fa-user"></i></a>
+  </nav>
+</header>
+
+<main class="soporte">
+  <h1>Centro de soporte</h1>
+  <form class="form-grid" onsubmit="return false;">
+    <input type="email" placeholder="Tu correo" required>
+    <select required>
+      <option value="">Tipo de solicitud</option>
+      <option>Consulta</option>
+      <option>Queja</option>
+      <option>Reclamo</option>
+      <option>Sugerencia</option>
+    </select>
+    <textarea rows="6" placeholder="Describe tu caso..." required></textarea>
+    <button class="btn">Enviar</button>
+  </form>
+</main>
+
+<footer class="site-footer">
+        <ul class="links">
+            <li><a href="#">Política de Privacidad</a></li>
+            <li><a href="#">Términos y Condiciones</a></li>
+            <li><a href="soporte.html">Soporte</a></li>
+        </ul>
+        <div class="footer-social">
+            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+        </div>
+        <p>© 2025 SKY</p>
+    </footer>
+<script src="js/main.js"></script>
+</body>
+</html>

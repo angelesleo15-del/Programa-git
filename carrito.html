@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKY — Carrito</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="img/logo.JPG" alt="SKY"></a>
+    <nav class="nav">
+      <a href="productos.html">Productos</a>
+      <a class="active" href="carrito.html">Carrito</a>
+      <a href="notificaciones.html" title="Notificaciones"><i class="fas fa-bell"></i></a>
+      <a href="login.html" title="Cuenta"><i class="fas fa-user"></i></a>
+    </nav>
+  </header>
+
+  <main class="carrito">
+    <h1>Tu carrito</h1>
+    <table class="cart-table">
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Precio</th>
+          <th>Cant.</th>
+          <th>Subtotal</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="cartBody">
+        <tr>
+          <td>Producto de prueba</td>
+          <td>$100</td>
+          <td>1</td>
+          <td>$100</td>
+          <td><button>Eliminar</button></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="cart-summary">
+      <div class="cupón">
+        <input type="text" placeholder="Cupón de descuento">
+        <button class="btn-sec">Aplicar</button>
+      </div>
+      <p class="totales"><strong>Total:</strong> <span id="cartTotal">$0</span></p>
+      <div class="acciones">
+        <a class="btn-sec" href="productos.html">Seguir comprando</a>
+        <a class="btn" href="resumen-orden.html">Continuar</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <ul class="links">
+      <li><a href="#">Política de Privacidad</a></li>
+      <li><a href="#">Términos y Condiciones</a></li>
+      <li><a href="soporte.html">Soporte</a></li>
+    </ul>
+    <div class="footer-social">
+      <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+    </div>
+    <p>© 2025 SKY</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

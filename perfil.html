@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKY — Perfil</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="img/logo.JPG" alt="SKY"></a>
+    <nav class="nav">
+      <a class="active" href="perfil.html">Perfil</a>
+      <a href="envio.html">Seguimiento</a>
+      <a href="notificaciones.html">Notificaciones</a>
+      <a href="carrito.html" title="Carrito"><i class="fas fa-shopping-cart"></i></a>
+      <a href="login.html" title="Cuenta"><i class="fas fa-user"></i></a>
+    </nav>
+  </header>
+
+  <main class="perfil">
+    <h1>Mi perfil</h1>
+    <section class="panel">
+      <h2>Datos personales</h2>
+      <form class="form-grid" onsubmit="return false;">
+        <input type="text" placeholder="Nombre completo">
+        <input type="email" placeholder="Correo">
+        <input type="password" placeholder="Nueva contraseña">
+        <button class="btn">Guardar</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Direcciones guardadas</h2>
+      <ul class="simple-list">
+        <li>Calle 123 #45-67, Cali — <a href="#">Editar</a> | <a href="#">Eliminar</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Historial de compras</h2>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Orden</th>
+            <th>Fecha</th>
+            <th>Total</th>
+            <th>Estado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#1234</td>
+            <td>2025-08-10</td>
+            <td>$140.000</td>
+            <td>Enviado</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <ul class="links">
+      <li><a href="#">Política de Privacidad</a></li>
+      <li><a href="#">Términos y Condiciones</a></li>
+      <li><a href="soporte.html">Soporte</a></li>
+    </ul>
+    <div class="footer-social">
+      <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+    </div>
+    <p>© 2025 SKY</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

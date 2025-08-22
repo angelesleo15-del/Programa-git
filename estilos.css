@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #FFFFFF;
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: lab(41.76% 46.1 -50.05 / 0.822);
+    padding: 10px 20px;
+}
+
+header nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.logo img {
+    height: 60px;
+    width: auto;
+    margin-right: 20px;
+}
+
+/* Centrar la sección de productos destacados */
+.productos.destacados {
+    text-align: center;
+    padding: 40px 0;
+}
+
+
+
+/* Centrar y espaciar la grilla de productos */
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    /* Más espacio entre productos */
+    margin-top: 30px;
+}
+
+/* Dar más espacio y mejorar la apariencia de las tarjetas */
+.card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+    padding: 24px 18px;
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: box-shadow 0.2s;
+}
+
+.card img {
+    width: 250px;
+    /* ancho fijo */
+    height: 250px;
+    /* alto fijo */
+    object-fit: cover;
+    /* recorta la imagen para que no se deforme */
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.card h3 {
+    margin: 12px 0 8px 0;
+}
+
+.card .price {
+    font-weight: bold;
+    color: #2a7ae4;
+    margin-bottom: 12px;
+}
+
+.card .btn {
+    margin-top: auto;
+}
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 900px;
+    height: 350px;
+    object-fit: cover;
+    position: left;
+}
+
+.productos {
+    padding: 20px;
+    background-color: #C8A2C8;
+}
+
+.producto-card {
+    background: white;
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+}
+
+.producto-card img {
+    width: 100%;
+}
+
+/* Centrar y espaciar el contenido del banner */
+.banner-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    background: rgba(138, 43, 226, 0.7);
+    /* Fondo semitransparente */
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+}
+
+.banner-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 18px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.banner-content p {
+    font-size: 1.3rem;
+    margin-bottom: 22px;
+    font-weight: 500;
+}
+
+/* estilos.css */
+.btn {
+    background-color: #005BAC;
+    /* Cambia este color por el que prefieras */
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background-color: #005BAC;
+    /* Color al pasar el mouse */
+}
+
+button {
+    background-color: #904dcf;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #8A2BE2;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.pse-button {
+    display: inline-flex;
+    align-items: center;
+    background-color: #005BAC;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.pse-button img {
+    height: 25px;
+    margin-right: 10px;
+}
+
+.login-social a {
+    display: inline-flex;
+    align-items: center;
+    background-color: #eee;
+    padding: 8px 12px;
+    margin: 5px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.login-google img,
+.login-facebook img {
+    height: 20px;
+    margin-right: 8px;
+}
+
+.login-google {
+    background-color: white;
+    border: 1px solid #ccc;
+}
+
+.login-facebook {
+    background-color: #1877F2;
+    color: white;
+}
+
+html, body, input, button, select, textarea, h1, h2, h3, h4, h5, h6, a, p, li, th, td {
+    font-family: 'Montserrat', sans-serif !important;
+}
